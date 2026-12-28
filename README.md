@@ -57,4 +57,7 @@ The cloud build can't test a real camera. Turn on **Settings > Show live readout
 
 - Originals are written once and never changed. Every redo starts from the original.
 - About six frames a second are analyzed, fewer when the phone is warm.
-- Every push builds the app with Xcode 27 and runs the tests on a simulated iPhone 11. Results, screenshots and the installable file go to the `build-output` branch.
+- Every push builds the app twice and runs the tests on a simulated iPhone 11 each time.
+  - Xcode 27 results go to the `build-output` branch. This is the version to install. GitHub has few Macs with Xcode 27, so this can take a while. It retries by itself.
+  - Xcode 26 results go to the `check-output` branch, as a quicker check and a fallback.
+- The simulator has no camera, and some of Apple's Vision models don't work in it. Scene names and subject outlines can only be checked on the phone.

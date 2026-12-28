@@ -1,0 +1,64 @@
+name: Kadr
+options:
+  bundleIdPrefix: com.kadr
+  createIntermediateGroups: true
+  deploymentTarget:
+    iOS: "18.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1"
+    GENERATE_INFOPLIST_FILE: NO
+targets:
+  Kadr:
+    type: application
+    platform: iOS
+    sources:
+      - path: Kadr
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kadr.camera
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    info:
+      path: Kadr/App/Info.plist
+      properties:
+        CFBundleDisplayName: Kadr
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSRequiresIPhoneOS: true
+        NSCameraUsageDescription: Kadr shows the live camera picture, guides your framing and takes photos. Analysis stays on this iPhone.
+        NSPhotoLibraryAddUsageDescription: Kadr saves your original and enhanced photos to your library.
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIUserInterfaceStyle: Dark
+        ITSAppUsesNonExemptEncryption: false
+  KadrTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: KadrTests
+        excludes:
+          - Samples
+      - path: KadrTests/Samples
+        buildPhase: resources
+    dependencies:
+      - target: Kadr
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kadr.camera.tests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Kadr:
+    build:
+      targets:
+        Kadr: all
+        KadrTests: [test]
+    test:
+      targets:
+        - KadrTests

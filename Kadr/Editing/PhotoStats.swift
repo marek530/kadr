@@ -7,6 +7,8 @@ struct PhotoStats: Codable, Equatable, Sendable {
     var p50 = 0.46
     var p90 = 0.82
     var p98 = 0.95
+    /// The same for each pixel's strongest channel. Saturated colors clip long before they look bright.
+    var m98 = 0.95
     /// Share of pixels with a blown-out channel.
     var clipHigh = 0.0
     var crushed = 0.0
@@ -32,6 +34,7 @@ struct PhotoStats: Codable, Equatable, Sendable {
         let linear = (0...255).map { ColorMath.decode(Double($0) / 255) }
         var brightness = [Double](repeating: 0, count: count)
         var histogram = [Int](repeating: 0, count: 2048)
+        var channelHistogram = histogram
         var clipped = 0
         var black = 0
         var saturationSum = 0.0
@@ -45,11 +48,12 @@ struct PhotoStats: Codable, Equatable, Sendable {
             brightness[i] = y
             histogram[min(Int(y * 2048), 2047)] += 1
             let high = max(r, g, b)
+            channelHistogram[min(Int(high * 2048), 2047)] += 1
             let saturation = high > 0.08 ? (high - min(r, g, b)) / high : 0
             saturationSum += saturation
             if high >= 0.98 { clipped += 1 }
             if y <= 0.02 { black += 1 }
-            if saturation < 0.22, y > 0.2, y < 0.92 {
+            if saturation < 0.22, y > 0.2, y < 0.92, !Self.couldBeSky(r, b, y) {
                 neutral.count += 1
                 neutral.r += linear[Int(pixels[i * 4])]
                 neutral.g += linear[Int(pixels[i * 4 + 1])]
@@ -57,7 +61,7 @@ struct PhotoStats: Codable, Equatable, Sendable {
             }
         }
 
-        func percentile(_ share: Double) -> Double {
+        func percentile(_ share: Double, in histogram: [Int]) -> Double {
             let wanted = share * Double(count)
             var seen = 0.0
             for (bin, amount) in histogram.enumerated() {
@@ -66,11 +70,12 @@ struct PhotoStats: Codable, Equatable, Sendable {
             }
             return 1
         }
-        p02 = percentile(0.02)
-        p10 = percentile(0.10)
-        p50 = percentile(0.50)
-        p90 = percentile(0.90)
-        p98 = percentile(0.98)
+        p02 = percentile(0.02, in: histogram)
+        p10 = percentile(0.10, in: histogram)
+        p50 = percentile(0.50, in: histogram)
+        p90 = percentile(0.90, in: histogram)
+        p98 = percentile(0.98, in: histogram)
+        m98 = percentile(0.98, in: channelHistogram)
         clipHigh = Double(clipped) / Double(count)
         crushed = Double(black) / Double(count)
         sat = saturationSum / Double(count)
@@ -82,7 +87,9 @@ struct PhotoStats: Codable, Equatable, Sendable {
 
         var bright = (count: 0, r: 0.0, g: 0.0, b: 0.0)
         for i in 0..<count where brightness[i] >= p90 {
-            guard max(pixels[i * 4], pixels[i * 4 + 1], pixels[i * 4 + 2]) < 250 else { continue }
+            guard max(pixels[i * 4], pixels[i * 4 + 1], pixels[i * 4 + 2]) < 250,
+                  !Self.couldBeSky(Double(pixels[i * 4]) / 255, Double(pixels[i * 4 + 2]) / 255, brightness[i])
+            else { continue }
             bright.count += 1
             bright.r += linear[Int(pixels[i * 4])]
             bright.g += linear[Int(pixels[i * 4 + 1])]
@@ -96,6 +103,11 @@ struct PhotoStats: Codable, Equatable, Sendable {
         } else {
             wSat = 0
         }
+    }
+
+    /// Pale blue in the brighter half is usually sky or haze. Calling it a color cast turns skies pink.
+    private static func couldBeSky(_ red: Double, _ blue: Double, _ brightness: Double) -> Bool {
+        blue > red * 1.04 && brightness > 0.5
     }
 }
 

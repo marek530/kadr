@@ -75,6 +75,9 @@ struct EditPlanner: Sendable {
             // Bright areas already present mean the dark median is intentional.
             ev *= 1 - ((s.clipHigh - 0.01) / 0.12).clamped(0, 0.7)
             ev *= 1 - ((s.p90 - 0.55) / 0.35).clamped(0, 0.8)
+            // Leave room for the strongest color, such as the red in a flower.
+            let room = log2(ColorMath.decode(0.97) / max(ColorMath.decode(s.m98), 1e-3))
+            ev = min(ev, max(0, room) + 0.2)
         } else {
             // Don't darken a picture that already has deep shadows.
             ev *= ((s.p10 - 0.05) / 0.3).clamped(0.3, 1)
@@ -93,7 +96,7 @@ struct EditPlanner: Sendable {
         r.highlightEV = ((p98 - 0.88) / 0.14).clamped(0, 1) * 0.45 + (s.clipHigh * 4).clamped(0, 0.3)
         // A picture whose darkest tones are gray is hazy, so its black point may move further.
         r.black = (p02 * 0.7).clamped(0, 0.07 + (p02 - 0.15).clamped(0, 0.25) * 0.7)
-        r.white = 1 - ((1 - p98) * 0.55).clamped(0, 0.10)
+        r.white = 1 - ((1 - max(p98, exposed(s.m98))) * 0.55).clamped(0, 0.10)
         let range = (p90 - p10) / (r.white - r.black)
         r.contrast = ((0.66 - range) * 0.75).clamped(0.02, 0.34)
 

@@ -28,22 +28,26 @@ struct EditRenderer {
         if let mask { image = separated(image, recipe: recipe, mask: mask, longSide: longSide) }
         if recipe.skyEV < 0 { image = skyBalanced(image, recipe: recipe) }
 
-        if recipe.clarity > 0 {
+        // Scale down so brightened highlights still fit in the grading table, which then rolls them off.
+        let fit = 1 / recipe.headroom
+        image = scaled(image, red: fit, green: fit, blue: fit)
+        image = asSeen(image) { seen in
+            guard recipe.clarity > 0 else { return seen }
             let filter = CIFilter.unsharpMask()
-            filter.inputImage = image.clampedToExtent()
+            filter.inputImage = seen.clampedToExtent()
             filter.radius = Float(longSide * 0.012)
             filter.intensity = Float(recipe.clarity)
-            image = filter.outputImage?.cropped(to: extent) ?? image
+            return filter.outputImage?.cropped(to: extent) ?? seen
         }
-
         image = graded(image, recipe: recipe)
-
-        if recipe.sharpness > 0 {
+        image = asSeen(image) { seen in
+            guard recipe.sharpness > 0 else { return seen }
             let filter = CIFilter.sharpenLuminance()
-            filter.inputImage = image.clampedToExtent()
+            filter.inputImage = seen.clampedToExtent()
             filter.sharpness = Float(recipe.sharpness)
-            filter.radius = 1.6
-            image = filter.outputImage?.cropped(to: extent) ?? image
+            // Tuned for the camera's 4032 pixel photos.
+            filter.radius = Float(max(1.6 * longSide / 4032, 0.5))
+            return filter.outputImage?.cropped(to: extent) ?? seen
         }
         return image.cropped(to: extent)
     }
@@ -60,16 +64,23 @@ struct EditRenderer {
     /// Opens shadows and holds back highlights by area, so local contrast survives.
     private func tonesBalanced(_ image: CIImage, recipe: EditRecipe, longSide: CGFloat) -> CIImage {
         guard recipe.shadowEV > 0.01 || recipe.highlightEV > 0.01 else { return image }
-        let brightness = blurredBrightness(of: image, radius: longSide * 0.025)
+        let own = brightness(of: image)
+        let area = blurred(own, radius: longSide * 0.025)
         var result = image
         if recipe.shadowEV > 0.01 {
-            // 1 in black areas, falling to 0 at middle gray.
-            let shadows = ramp(brightness, slope: -2, offset: 1)
+            // 1 in black areas, falling to 0 at middle gray. Bright spots in dark areas are left alone.
+            let brighter = CIFilter.maximumCompositing()
+            brighter.inputImage = own
+            brighter.backgroundImage = area
+            let shadows = ramp(brighter.outputImage ?? area, slope: -2, offset: 1)
             result = blend(gained(image, stops: recipe.shadowEV), over: result, mask: shadows)
         }
         if recipe.highlightEV > 0.01 {
-            // 0 up to just above middle gray, rising to 1 at white.
-            let highlights = ramp(brightness, slope: 1 / 0.45, offset: -0.55 / 0.45)
+            // 0 up to just above middle gray, rising to 1 at white. Dark leaves against the sky are left alone.
+            let darker = CIFilter.minimumCompositing()
+            darker.inputImage = own
+            darker.backgroundImage = area
+            let highlights = ramp(darker.outputImage ?? area, slope: 1 / 0.45, offset: -0.55 / 0.45)
             result = blend(gained(result, stops: -recipe.highlightEV), over: result, mask: highlights)
         }
         return result
@@ -111,10 +122,8 @@ struct EditRenderer {
     }
 
     private func graded(_ image: CIImage, recipe: EditRecipe) -> CIImage {
-        // Scale down so brightened highlights still fit in the table, which then rolls them off.
-        let fit = 1 / recipe.headroom
         let filter = CIFilter.colorCubeWithColorSpace()
-        filter.inputImage = scaled(image, red: fit, green: fit, blue: fit)
+        filter.inputImage = image
         filter.cubeDimension = Float(Self.tableSize)
         filter.cubeData = ColorGrade(recipe).table(size: Self.tableSize)
         filter.colorSpace = Self.gradeSpace
@@ -159,7 +168,17 @@ struct EditRenderer {
         return filter.outputImage ?? image
     }
 
-    private func blurredBrightness(of image: CIImage, radius: CGFloat) -> CIImage {
+    /// Works on values spaced the way eyes see them. In linear light, detail filters crush anything
+    /// dark that touches something bright.
+    private func asSeen(_ image: CIImage, _ body: (CIImage) -> CIImage) -> CIImage {
+        let encode = CIFilter.linearToSRGBToneCurve()
+        encode.inputImage = clampedToUnit(image)
+        let decode = CIFilter.sRGBToneCurveToLinear()
+        decode.inputImage = clampedToUnit(body(encode.outputImage ?? image))
+        return decode.outputImage ?? image
+    }
+
+    private func brightness(of image: CIImage) -> CIImage {
         let weights = CIVector(x: 0.2126, y: 0.7152, z: 0.0722, w: 0)
         let gray = CIFilter.colorMatrix()
         gray.inputImage = image
@@ -168,12 +187,14 @@ struct EditRenderer {
         gray.bVector = weights
         gray.aVector = CIVector(x: 0, y: 0, z: 0, w: 1)
         gray.biasVector = CIVector(x: 0, y: 0, z: 0, w: 0)
-
         let encode = CIFilter.linearToSRGBToneCurve()
         encode.inputImage = clampedToUnit(gray.outputImage ?? image)
+        return encode.outputImage ?? image
+    }
 
+    private func blurred(_ image: CIImage, radius: CGFloat) -> CIImage {
         let blur = CIFilter.gaussianBlur()
-        blur.inputImage = (encode.outputImage ?? image).clampedToExtent()
+        blur.inputImage = image.clampedToExtent()
         blur.radius = Float(radius)
         return (blur.outputImage ?? image).cropped(to: image.extent)
     }

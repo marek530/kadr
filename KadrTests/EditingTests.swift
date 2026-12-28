@@ -1,6 +1,7 @@
 import CoreGraphics
 import ImageIO
 import UniformTypeIdentifiers
+import Vision
 import XCTest
 @testable import Kadr
 
@@ -126,6 +127,31 @@ final class EditingTests: XCTestCase {
         }
     }
 
+    /// The simulator can't run every Vision model, so this only records what is available there.
+    func testRecordVisionSupport() throws {
+        let request = VNClassifyImageRequest()
+        let names = try request.supportedIdentifiers()
+        Samples.keep(Data(names.sorted().joined(separator: "\n").utf8), as: "labels.txt")
+        XCTAssertGreaterThan(names.count, 100)
+        for name in ["astronaut", "coffee", "china"] {
+            let handler = VNImageRequestHandler(data: try Samples.data(name), options: [:])
+            do {
+                try handler.perform([request])
+                let top = (request.results ?? []).sorted { $0.confidence > $1.confidence }.prefix(10)
+                print("KADR labels \(name):", top.map { "\($0.identifier) \($0.confidence)" })
+            } catch {
+                print("KADR labels \(name) failed: \(error)")
+            }
+            let people = VNGeneratePersonSegmentationRequest()
+            do {
+                try handler.perform([people])
+                print("KADR person mask \(name): \(people.results?.count ?? 0)")
+            } catch {
+                print("KADR person mask \(name) failed: \(error)")
+            }
+        }
+    }
+
     /// Runs the whole engine on real photos: decode, analyze, edit, encode.
     func testEngineEditsRealPhotos() async throws {
         let engine = EditEngine()
@@ -169,7 +195,8 @@ final class EditingTests: XCTestCase {
         let natural = try XCTUnwrap(medians[.natural])
         XCTAssertGreaterThan(try XCTUnwrap(medians[.bright]).p50, natural.p50)
         XCTAssertGreaterThan(try XCTUnwrap(medians[.rich]).sat, natural.sat)
-        XCTAssertGreaterThan(try XCTUnwrap(medians[.soft]).p10, natural.p10)
+        let soft = try XCTUnwrap(medians[.soft])
+        XCTAssertLessThan(soft.p90 - soft.p10, natural.p90 - natural.p10, "Soft means a smaller range of tones")
     }
 
     /// The camera stores portrait photos sideways with a rotation tag. The edit must come out upright.

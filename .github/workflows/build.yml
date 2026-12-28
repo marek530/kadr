@@ -15,14 +15,14 @@ permissions:
 jobs:
   build:
     # Xcode 27 makes the app that gets installed. GitHub has few of those Macs and sometimes gives up
-    # waiting for one, so an older image runs the same steps to catch mistakes early.
+    # waiting for one, so an older, less busy kind runs the same steps with Xcode 26.
     strategy:
       fail-fast: false
       matrix:
         include:
           - image: xcode-27
             branch: build-output
-          - image: macos-15
+          - image: macos-26-intel
             branch: check-output
     name: ${{ matrix.image }}
     runs-on: ${{ matrix.image }}

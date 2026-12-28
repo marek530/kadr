@@ -1,0 +1,178 @@
+03:06:42 Command line invocation:
+03:06:42     /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Kadr.xcodeproj -scheme Kadr -destination id=B6FE3448-A3A8-4866-AD1E-97F63CE71559 -derivedDataPath build/tests -parallel-testing-enabled NO -test-timeouts-enabled YES -default-test-execution-time-allowance 420 -maximum-test-execution-time-allowance 480
+03:06:42 
+03:09:26 2026-12-28 03:09:25.777281+0000 Kadr[15351:50956] [] <<<< FigCaptureSourceSimulator >>>> signalled err=-12784 at <>:259
+03:09:26 2026-12-28 03:09:25.825709+0000 Kadr[15351:50956] [] <<<< FigCaptureSourceSimulator >>>> signalled err=-12784 at <>:259
+03:09:26 2026-12-28 03:09:25.830234+0000 Kadr[15351:50956] [] <<<< FormatDescription >>>> signalled err=-12710 at <>:1002
+03:09:26 2026-12-28 03:09:25.832992+0000 Kadr[15351:50956] [] (Fig) signalled err=-12710 at <>:601
+03:09:26 2026-12-28 03:09:25.841672+0000 Kadr[15351:50956] [] <<<< FormatDescription >>>> signalled err=-12710 at <>:1002
+03:09:26 2026-12-28 03:09:25.843516+0000 Kadr[15351:50956] [] (Fig) signalled err=-12710 at <>:601
+03:09:26 2026-12-28 03:09:25.851623+0000 Kadr[15351:50956] [] <<<< FormatDescription >>>> signalled err=-12710 at <>:1002
+03:09:26 2026-12-28 03:09:25.854497+0000 Kadr[15351:50956] [] (Fig) signalled err=-12710 at <>:601
+03:09:26 2026-12-28 03:09:25.860537+0000 Kadr[15351:50956] [] <<<< FigCaptureSourceSimulator >>>> signalled err=-12784 at <>:259
+03:09:26 2026-12-28 03:09:25.866865+0000 Kadr[15351:50956] [] <<<< FigCaptureSourceSimulator >>>> signalled err=-12784 at <>:259
+03:09:26 2026-12-28 03:09:25.907622+0000 Kadr[15351:52620] [Core] {"msg":"file does not exist... clearing", "file":/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, "error":Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.CoreMotion.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, NSURL=file:///Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2026.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed%20Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, NSUnderlyingError=0x600000c1b030 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}}
+03:09:27 2026-12-28 03:09:27.471106+0000 Kadr[15351:52600] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+03:09:27 2026-12-28 03:09:27.770506+0000 Kadr[15351:52598] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+03:09:30 Test Suite 'All tests' started at 2026-12-28 03:09:30.934.
+03:09:31 Test Suite 'KadrTests.xctest' started at 2026-12-28 03:09:30.936.
+03:09:31 Test Suite 'AdvisorTests' started at 2026-12-28 03:09:30.936.
+03:09:31 Test Case '-[KadrTests.AdvisorTests testDigitalZoomIsDiscouraged]' started.
+03:09:31 Test Case '-[KadrTests.AdvisorTests testDigitalZoomIsDiscouraged]' passed (0.010 seconds).
+03:09:31 Test Case '-[KadrTests.AdvisorTests testExposureLiftsBacklitFacesAndSettles]' started.
+03:09:31 Test Case '-[KadrTests.AdvisorTests testExposureLiftsBacklitFacesAndSettles]' passed (0.009 seconds).
+03:09:31 Test Case '-[KadrTests.AdvisorTests testExposureProtectsHighlights]' started.
+03:09:31 Test Case '-[KadrTests.AdvisorTests testExposureProtectsHighlights]' passed (0.003 seconds).
+03:09:31 Test Case '-[KadrTests.AdvisorTests testNoUltraWideAdviceWithoutTheLens]' started.
+03:09:31 Test Case '-[KadrTests.AdvisorTests testNoUltraWideAdviceWithoutTheLens]' passed (0.003 seconds).
+03:09:31 Test Case '-[KadrTests.AdvisorTests testSceneLabels]' started.
+03:09:31 Test Case '-[KadrTests.AdvisorTests testSceneLabels]' passed (0.006 seconds).
+03:09:31 Test Case '-[KadrTests.AdvisorTests testUltraWideForBrightLandscapeOnly]' started.
+03:09:31 Test Case '-[KadrTests.AdvisorTests testUltraWideForBrightLandscapeOnly]' passed (0.003 seconds).
+03:09:31 Test Case '-[KadrTests.AdvisorTests testUltraWideIsRejectedWhenUnsuitable]' started.
+03:09:31 Test Case '-[KadrTests.AdvisorTests testUltraWideIsRejectedWhenUnsuitable]' passed (0.003 seconds).
+03:09:31 Test Suite 'AdvisorTests' passed at 2026-12-28 03:09:31.000.
+03:09:31 	 Executed 7 tests, with 0 failures (0 unexpected) in 0.038 (0.064) seconds
+03:09:32 Test Suite 'CoachTests' started at 2026-12-28 03:09:31.001.
+03:09:32 Test Case '-[KadrTests.CoachTests testBacklitSubject]' started.
+03:09:32 Test Case '-[KadrTests.CoachTests testBacklitSubject]' passed (0.009 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testBystanderAndEdgeObjectAreReported]' started.
+03:09:32 Test Case '-[KadrTests.CoachTests testBystanderAndEdgeObjectAreReported]' passed (0.003 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testCenteredHorizonMovesToAThird]' started.
+03:09:32 Test Case '-[KadrTests.CoachTests testCenteredHorizonMovesToAThird]' passed (0.811 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testCutHeadTiltsUp]' started.
+03:09:32 Test Case '-[KadrTests.CoachTests testCutHeadTiltsUp]' passed (0.003 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testFaceLeavingOnTheLeftTurnsCameraLeft]' started.
+03:09:32 Test Case '-[KadrTests.CoachTests testFaceLeavingOnTheLeftTurnsCameraLeft]' passed (0.003 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testFeetCut]' started.
+03:09:32 Test Case '-[KadrTests.CoachTests testFeetCut]' passed (0.002 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testFollowingPlacementAdviceConverges]' started.
+03:09:32 Test Case '-[KadrTests.CoachTests testFollowingPlacementAdviceConverges]' passed (0.007 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testGroupWiderThanFrameStepsBack]' started.
+03:09:32 Test Case '-[KadrTests.CoachTests testGroupWiderThanFrameStepsBack]' passed (0.028 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testLookingDownAtAFaceLowersThePhone]' started.
+03:09:32 Test Case '-[KadrTests.CoachTests testLookingDownAtAFaceLowersThePhone]' passed (0.003 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testMovingSubjectSilencesFineAdvice]' started.
+03:09:32 Test Case '-[KadrTests.CoachTests testMovingSubjectSilencesFineAdvice]' passed (0.003 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testSmootherIgnoresFlicker]' started.
+03:09:32 Test Case '-[KadrTests.CoachTests testSmootherIgnoresFlicker]' passed (0.003 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testTiltedPhoneIsLeveledTheRightWay]' started.
+03:09:32 Test Case '-[KadrTests.CoachTests testTiltedPhoneIsLeveledTheRightWay]' passed (0.006 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testTinySubjectStepsCloserButViewsDoNot]' started.
+03:09:32 Test Case '-[KadrTests.CoachTests testTinySubjectStepsCloserButViewsDoNot]' passed (0.010 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testTooMuchHeadroomTiltsDown]' started.
+03:09:33 Test Case '-[KadrTests.CoachTests testTooMuchHeadroomTiltsDown]' passed (0.002 seconds).
+03:09:33 Test Case '-[KadrTests.CoachTests testVeryDark]' started.
+03:09:33 Test Case '-[KadrTests.CoachTests testVeryDark]' passed (0.003 seconds).
+03:09:33 Test Case '-[KadrTests.CoachTests testWellFramedPortraitIsReady]' started.
+03:09:33 Test Case '-[KadrTests.CoachTests testWellFramedPortraitIsReady]' passed (0.005 seconds).
+03:09:33 Test Suite 'CoachTests' passed at 2026-12-28 03:09:31.925.
+03:09:33 	 Executed 16 tests, with 0 failures (0 unexpected) in 0.900 (0.924) seconds
+03:09:33 Test Suite 'EditingTests' started at 2026-12-28 03:09:31.926.
+03:09:33 Test Case '-[KadrTests.EditingTests testBacklitSubjectIsLiftedWithoutChasingATarget]' started.
+03:09:33 Test Case '-[KadrTests.EditingTests testBacklitSubjectIsLiftedWithoutChasingATarget]' passed (0.017 seconds).
+03:09:33 Test Case '-[KadrTests.EditingTests testBrokenFileIsReported]' started.
+03:09:35 2026-12-28 03:09:32.036999+0000 Kadr[15351:52600] [Kadr] createImageAtIndex:2047: *** ERROR: createImageAtIndex 1 could not find plugin for image source [3 bytes] 01 02 03 00 00 00 00 00... '........'
+03:09:35 2026-12-28 03:09:32.037282+0000 Kadr[15351:52600] [Kadr] createImageAtIndex:2186: *** ERROR: createImageAtIndex[0] - 'n/a ' - failed to create image [-62]
+03:09:35 2026-12-28 03:09:32.037529+0000 Kadr[15351:52600] [Kadr] CGImageSourceCreateImageAtIndex:5180: *** ERROR: CGImageSourceCreateImageAtIndex[0] - 'n/a ' - failed to create image [-62]
+03:09:35 Test Case '-[KadrTests.EditingTests testBrokenFileIsReported]' passed (0.107 seconds).
+03:09:35 Test Case '-[KadrTests.EditingTests testDifferentPhotosGetDifferentEdits]' started.
+03:09:35 Test Case '-[KadrTests.EditingTests testDifferentPhotosGetDifferentEdits]' passed (0.015 seconds).
+03:09:35 Test Case '-[KadrTests.EditingTests testEngineEditsRealPhotos]' started.
+03:09:35 2026-12-28 03:09:32.179234+0000 Kadr[15351:52600] fopen failed for data file: errno = 2 (No such file or directory)
+03:09:35 2026-12-28 03:09:33.303690+0000 Kadr[15351:52600] fopen failed for data file: errno = 2 (No such file or directory)
+03:10:31 2026-12-28 03:10:30.253331+0000 Kadr[15351:52603] [Kadr] writeImageAtIndex:1094: ⭕️ ERROR: 'Kadr' is trying to save an opaque image (512x512) with 'AlphaLast'. This would unnecessarily increase the file size and will double (!!!) the required memory when decoding the image --> ignoring alpha.
+03:10:31 KADR astronaut scene=portrait changes=["Shadows opened", "Highlights recovered", "Color cast corrected"] recipe=EditRecipe(ev: -0.015691143481714378, shadowEV: 0.7971020039230542, highlightEV: 0.15281878349348088, black: 0.0001690497711551736, white: 0.9715780344139848, contrast: 0.02, vibrance: 0.05090634194752565, gR: 0.9366967340309739, gB: 1.02285793460732, clarity: 0.05, headroom: 1.0, subjectEV: 0.0, backgroundEV: 0.0, backgroundSaturation: 1.0, backgroundBlur: 0.0, skyEV: 0.0, noiseReduction: 0.0, sharpness: 0.22799999999999998)
+03:11:13 KADR cat scene=pet changes=["Color cast corrected", "Contrast added"] recipe=EditRecipe(ev: -0.02748143827588337, shadowEV: 0.0, highlightEV: 0.0, black: 0.07, white: 0.9, contrast: 0.20960008423905324, vibrance: 0.06, gR: 0.9411391000687623, gB: 1.0213797476266622, clarity: 0.12, headroom: 1.0, subjectEV: 0.0, backgroundEV: 0.0, backgroundSaturation: 1.0, backgroundBlur: 0.0, skyEV: 0.0, noiseReduction: 0.0, sharpness: 0.38)
+03:11:24 2026-12-28 03:11:24.231009+0000 Kadr[15351:52603] [Kadr] writeImageAtIndex:1094: ⭕️ ERROR: 'Kadr' is trying to save an opaque image (600x400) with 'AlphaLast'. This would unnecessarily increase the file size and will double (!!!) the required memory when decoding the image --> ignoring alpha.
+03:11:24 KADR coffee scene=general changes=["Brightened", "Shadows opened", "Highlights recovered", "Color cast corrected"] recipe=EditRecipe(ev: 0.1769403316627326, shadowEV: 0.49144138400514903, highlightEV: 0.37040457206146477, black: 0.023763343771484726, white: 1.0, contrast: 0.02, vibrance: 0.06, gR: 0.860329308525911, gB: 1.168241518293951, clarity: 0.12, headroom: 1.1304838105458936, subjectEV: 0.0, backgroundEV: 0.0, backgroundSaturation: 1.0, backgroundBlur: 0.0, skyEV: 0.0, noiseReduction: 0.0, sharpness: 0.38)
+03:11:33 2026-12-28 03:11:33.637364+0000 Kadr[15351:52603] [] <<<< CMPhotoCompressionSession+JFIF >>>> signalled err=-16990 at <>:1783
+03:11:33 KADR china scene=general changes=["Darkened slightly", "Shadows opened", "Highlights recovered", "Muted colors enriched"] recipe=EditRecipe(ev: -0.14444977164461312, shadowEV: 0.3547093572807991, highlightEV: 0.48167093106610914, black: 0.012833126353189468, white: 0.97616191567403, contrast: 0.02, vibrance: 0.19713940456821694, gR: 1.0033052527149176, gB: 1.033181180032392, clarity: 0.12, headroom: 1.0, subjectEV: 0.0, backgroundEV: 0.0, backgroundSaturation: 1.0, backgroundBlur: 0.0, skyEV: 0.0, noiseReduction: 0.0, sharpness: 0.38)
+03:11:56 2026-12-28 03:11:56.836680+0000 Kadr[15351:52603] [] <<<< CMPhotoCompressionSession+JFIF >>>> signalled err=-16990 at <>:1783
+03:11:56 KADR china_under scene=general changes=["Brightened", "Shadows opened", "Muted colors enriched"] recipe=EditRecipe(ev: 0.3093552911509494, shadowEV: 0.5284990930067075, highlightEV: 0.0, black: 0.0061413141251939725, white: 0.9, contrast: 0.02, vibrance: 0.20734335419693467, gR: 1.0181968473709466, gB: 0.9942262270420088, clarity: 0.12, headroom: 1.2391538254578578, subjectEV: 0.0, backgroundEV: 0.0, backgroundSaturation: 1.0, backgroundBlur: 0.0, skyEV: 0.0, noiseReduction: 0.0, sharpness: 0.38)
+03:12:06 2026-12-28 03:12:06.018138+0000 Kadr[15351:52603] [] <<<< CMPhotoCompressionSession+JFIF >>>> signalled err=-16990 at <>:1783
+03:12:06 KADR flower scene=general changes=["Brightened", "Shadows opened"] recipe=EditRecipe(ev: 0.3260733135885735, shadowEV: 0.37590041307513566, highlightEV: 0.006795247395833333, black: 0.03516027944093592, white: 1.0, contrast: 0.026666745368496808, vibrance: 0.06, gR: 1.0, gB: 1.0, clarity: 0.12, headroom: 1.2535967229811653, subjectEV: 0.0, backgroundEV: 0.0, backgroundSaturation: 1.0, backgroundBlur: 0.0, skyEV: 0.0, noiseReduction: 0.0, sharpness: 0.38)
+03:12:07 Test Case '-[KadrTests.EditingTests testEngineEditsRealPhotos]' passed (155.861 seconds).
+03:12:08 Test Case '-[KadrTests.EditingTests testGradeMatchesReference]' started.
+03:12:08 Test Case '-[KadrTests.EditingTests testGradeMatchesReference]' passed (0.007 seconds).
+03:12:08 Test Case '-[KadrTests.EditingTests testMeasurementsMatchReference]' started.
+03:12:11 Test Case '-[KadrTests.EditingTests testMeasurementsMatchReference]' passed (3.409 seconds).
+03:12:11 Test Case '-[KadrTests.EditingTests testNeutralRecipeLeavesColorsAlone]' started.
+03:12:11 Test Case '-[KadrTests.EditingTests testNeutralRecipeLeavesColorsAlone]' passed (0.008 seconds).
+03:12:11 Test Case '-[KadrTests.EditingTests testPlannerMatchesReference]' started.
+03:12:11 Test Case '-[KadrTests.EditingTests testPlannerMatchesReference]' passed (0.007 seconds).
+03:12:11 Test Case '-[KadrTests.EditingTests testRotatedPhotoComesOutUpright]' started.
+03:12:27 Test Case '-[KadrTests.EditingTests testRotatedPhotoComesOutUpright]' passed (15.962 seconds).
+03:12:27 Test Case '-[KadrTests.EditingTests testSceneLabelsExist]' started.
+03:12:27 KADR labels astronaut: ["outdoor 0.49286124", "night_sky 0.49088314", "sky 0.49088314", "celestial_body 0.17781223", "moon 0.17781164", "people 0.035321426", "adult 0.035315737", "material 0.015511609", "structure 0.01258058", "wood_natural 0.012302328"]
+03:12:31 KADR person mask astronaut: 1
+03:12:32 KADR labels coffee: ["outdoor 0.49286124", "night_sky 0.49088314", "sky 0.49088314", "celestial_body 0.17781223", "moon 0.17781164", "people 0.035321426", "adult 0.035315737", "material 0.015511609", "structure 0.01258058", "wood_natural 0.012302328"]
+03:12:36 KADR person mask coffee: 1
+03:12:36 KADR labels china: ["outdoor 0.49286124", "night_sky 0.49088314", "sky 0.49088314", "celestial_body 0.17781223", "moon 0.17781164", "people 0.035321426", "adult 0.035315737", "material 0.015511609", "structure 0.01258058", "wood_natural 0.012302328"]
+03:12:40 KADR person mask china: 1
+03:12:40 Test Case '-[KadrTests.EditingTests testSceneLabelsExist]' passed (13.202 seconds).
+03:12:40 Test Case '-[KadrTests.EditingTests testShoulderIsSmoothAndEndsAtWhite]' started.
+03:12:40 Test Case '-[KadrTests.EditingTests testShoulderIsSmoothAndEndsAtWhite]' passed (0.008 seconds).
+03:12:40 Test Case '-[KadrTests.EditingTests testStylesDiffer]' started.
+03:12:46 2026-12-28 03:12:46.165669+0000 Kadr[15351:65104] [] <<<< CMPhotoCompressionSession+JFIF >>>> signalled err=-16990 at <>:1783
+03:12:51 2026-12-28 03:12:51.986784+0000 Kadr[15351:65104] [] <<<< CMPhotoCompressionSession+JFIF >>>> signalled err=-16990 at <>:1783
+03:12:58 2026-12-28 03:12:58.145295+0000 Kadr[15351:65104] [] <<<< CMPhotoCompressionSession+JFIF >>>> signalled err=-16990 at <>:1783
+03:13:04 2026-12-28 03:13:04.585277+0000 Kadr[15351:65104] [] <<<< CMPhotoCompressionSession+JFIF >>>> signalled err=-16990 at <>:1783
+03:13:05 Test Case '-[KadrTests.EditingTests testStylesDiffer]' passed (24.755 seconds).
+03:13:05 Test Case '-[KadrTests.EditingTests testUnclearMaskIsNotUsed]' started.
+03:13:05 Test Case '-[KadrTests.EditingTests testUnclearMaskIsNotUsed]' passed (0.006 seconds).
+03:13:05 Test Case '-[KadrTests.EditingTests testUnderexposedPhotoGetsBrighter]' started.
+03:13:11 Test Case '-[KadrTests.EditingTests testUnderexposedPhotoGetsBrighter]' passed (5.791 seconds).
+03:13:11 Test Suite 'EditingTests' passed at 2026-12-28 03:13:11.106.
+03:13:11 	 Executed 14 tests, with 0 failures (0 unexpected) in 219.155 (219.180) seconds
+03:13:11 Test Suite 'GeometryTests' started at 2026-12-28 03:13:11.107.
+03:13:11 Test Case '-[KadrTests.GeometryTests testCaptureAngles]' started.
+03:13:11 Test Case '-[KadrTests.GeometryTests testCaptureAngles]' passed (0.003 seconds).
+03:13:11 Test Case '-[KadrTests.GeometryTests testGravity]' started.
+03:13:11 Test Case '-[KadrTests.GeometryTests testGravity]' passed (0.003 seconds).
+03:13:11 Test Case '-[KadrTests.GeometryTests testGridRotation]' started.
+03:13:11 Test Case '-[KadrTests.GeometryTests testGridRotation]' passed (0.003 seconds).
+03:13:11 Test Case '-[KadrTests.GeometryTests testLandscapeTopIsScreenRight]' started.
+03:13:11 Test Case '-[KadrTests.GeometryTests testLandscapeTopIsScreenRight]' passed (0.002 seconds).
+03:13:11 Test Case '-[KadrTests.GeometryTests testPreviewAndSensorConversionsAreInverse]' started.
+03:13:11 Test Case '-[KadrTests.GeometryTests testPreviewAndSensorConversionsAreInverse]' passed (0.003 seconds).
+03:13:11 Test Case '-[KadrTests.GeometryTests testPreviewMatchesUprightInPortrait]' started.
+03:13:11 Test Case '-[KadrTests.GeometryTests testPreviewMatchesUprightInPortrait]' passed (0.003 seconds).
+03:13:11 Test Suite 'GeometryTests' passed at 2026-12-28 03:13:11.135.
+03:13:11 	 Executed 6 tests, with 0 failures (0 unexpected) in 0.018 (0.027) seconds
+03:13:11 Test Suite 'ScreenTests' started at 2026-12-28 03:13:11.135.
+03:13:11 Test Case '-[KadrTests.ScreenTests testCameraFailureIsExplained]' started.
+03:13:23 2026-12-28 03:13:23.660618+0000 Kadr[15351:50956] [] <<<< FigCaptureSessionSimulator >>>> signalled err=-12782 at <>:297
+03:13:24 Test Case '-[KadrTests.ScreenTests testCameraFailureIsExplained]' passed (13.077 seconds).
+03:13:24 Test Case '-[KadrTests.ScreenTests testCameraScreens]' started.
+03:13:24 2026-12-28 03:13:24.345893+0000 Kadr[15351:50956] [] <<<< FigCaptureSessionSimulator >>>> signalled err=-12782 at <>:297
+03:13:26 2026-12-28 03:13:26.041419+0000 Kadr[15351:50956] [] <<<< FigCaptureSessionSimulator >>>> signalled err=-12782 at <>:297
+03:13:27 2026-12-28 03:13:27.810950+0000 Kadr[15351:50956] [] <<<< FigCaptureSessionSimulator >>>> signalled err=-12782 at <>:297
+03:13:32 2026-12-28 03:13:32.908057+0000 Kadr[15351:50956] [] <<<< FigCaptureSessionSimulator >>>> signalled err=-12782 at <>:297
+03:13:34 Test Case '-[KadrTests.ScreenTests testCameraScreens]' passed (10.452 seconds).
+03:13:34 Test Case '-[KadrTests.ScreenTests testReviewAndSettings]' started.
+03:13:45 2026-12-28 03:13:45.842077+0000 Kadr[15351:52603] [Kadr] createThumbnailAtIndex:2532: *** ERROR: kCGImageSourceThumbnailMaxPixelSize: 1800 is larger than image-dimension: 640x427
+03:13:50 Test Case '-[KadrTests.ScreenTests testReviewAndSettings]' passed (15.273 seconds).
+03:13:50 Test Suite 'ScreenTests' passed at 2026-12-28 03:13:49.959.
+03:13:50 	 Executed 3 tests, with 0 failures (0 unexpected) in 38.802 (38.824) seconds
+03:13:50 Test Suite 'StoreTests' started at 2026-12-28 03:13:49.960.
+03:13:50 Test Case '-[KadrTests.StoreTests testOriginalSurvivesEveryRedo]' started.
+03:14:15 Test Case '-[KadrTests.StoreTests testOriginalSurvivesEveryRedo]' passed (25.874 seconds).
+03:14:15 Test Case '-[KadrTests.StoreTests testShotsComeBackAfterRestart]' started.
+03:14:15 Test Case '-[KadrTests.StoreTests testShotsComeBackAfterRestart]' passed (0.013 seconds).
+03:14:15 Test Suite 'StoreTests' passed at 2026-12-28 03:14:15.849.
+03:14:15 	 Executed 2 tests, with 0 failures (0 unexpected) in 25.886 (25.890) seconds
+03:14:15 Test Suite 'KadrTests.xctest' passed at 2026-12-28 03:14:15.850.
+03:14:15 	 Executed 48 tests, with 0 failures (0 unexpected) in 284.798 (284.915) seconds
+03:14:16 Test Suite 'All tests' passed at 2026-12-28 03:14:15.852.
+03:14:16 	 Executed 48 tests, with 0 failures (0 unexpected) in 284.798 (284.917) seconds
+03:14:17 2026-12-28 03:14:17.871 xcodebuild[10481:37066] [MT] IDETestOperationsObserverDebug: 426.762 elapsed -- Testing started completed.
+03:14:17 2026-12-28 03:14:17.872 xcodebuild[10481:37066] [MT] IDETestOperationsObserverDebug: 0.078 sec, +0.078 sec -- start
+03:14:17 2026-12-28 03:14:17.872 xcodebuild[10481:37066] [MT] IDETestOperationsObserverDebug: 426.762 sec, +426.684 sec -- end
+03:14:19 
+03:14:19 Test session results, code coverage, and logs:
+03:14:19 	/Users/runner/work/kadr/kadr/build/tests/Logs/Test/Test-Kadr-2026.12.28_03-06-54-+0000.xcresult
+03:14:19 
+03:14:19 ** TEST EXECUTE SUCCEEDED **
+03:14:19 
+03:14:19 Testing started

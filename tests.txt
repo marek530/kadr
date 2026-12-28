@@ -1,0 +1,57 @@
+03:09:31 Test Case '-[KadrTests.AdvisorTests testDigitalZoomIsDiscouraged]' passed (0.010 seconds).
+03:09:31 Test Case '-[KadrTests.AdvisorTests testExposureLiftsBacklitFacesAndSettles]' passed (0.009 seconds).
+03:09:31 Test Case '-[KadrTests.AdvisorTests testExposureProtectsHighlights]' passed (0.003 seconds).
+03:09:31 Test Case '-[KadrTests.AdvisorTests testNoUltraWideAdviceWithoutTheLens]' passed (0.003 seconds).
+03:09:31 Test Case '-[KadrTests.AdvisorTests testSceneLabels]' passed (0.006 seconds).
+03:09:31 Test Case '-[KadrTests.AdvisorTests testUltraWideForBrightLandscapeOnly]' passed (0.003 seconds).
+03:09:31 Test Case '-[KadrTests.AdvisorTests testUltraWideIsRejectedWhenUnsuitable]' passed (0.003 seconds).
+03:09:31 	 Executed 7 tests, with 0 failures (0 unexpected) in 0.038 (0.064) seconds
+03:09:32 Test Case '-[KadrTests.CoachTests testBacklitSubject]' passed (0.009 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testBystanderAndEdgeObjectAreReported]' passed (0.003 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testCenteredHorizonMovesToAThird]' passed (0.811 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testCutHeadTiltsUp]' passed (0.003 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testFaceLeavingOnTheLeftTurnsCameraLeft]' passed (0.003 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testFeetCut]' passed (0.002 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testFollowingPlacementAdviceConverges]' passed (0.007 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testGroupWiderThanFrameStepsBack]' passed (0.028 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testLookingDownAtAFaceLowersThePhone]' passed (0.003 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testMovingSubjectSilencesFineAdvice]' passed (0.003 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testSmootherIgnoresFlicker]' passed (0.003 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testTiltedPhoneIsLeveledTheRightWay]' passed (0.006 seconds).
+03:09:32 Test Case '-[KadrTests.CoachTests testTinySubjectStepsCloserButViewsDoNot]' passed (0.010 seconds).
+03:09:33 Test Case '-[KadrTests.CoachTests testTooMuchHeadroomTiltsDown]' passed (0.002 seconds).
+03:09:33 Test Case '-[KadrTests.CoachTests testVeryDark]' passed (0.003 seconds).
+03:09:33 Test Case '-[KadrTests.CoachTests testWellFramedPortraitIsReady]' passed (0.005 seconds).
+03:09:33 	 Executed 16 tests, with 0 failures (0 unexpected) in 0.900 (0.924) seconds
+03:09:33 Test Case '-[KadrTests.EditingTests testBacklitSubjectIsLiftedWithoutChasingATarget]' passed (0.017 seconds).
+03:09:35 Test Case '-[KadrTests.EditingTests testBrokenFileIsReported]' passed (0.107 seconds).
+03:09:35 Test Case '-[KadrTests.EditingTests testDifferentPhotosGetDifferentEdits]' passed (0.015 seconds).
+03:12:07 Test Case '-[KadrTests.EditingTests testEngineEditsRealPhotos]' passed (155.861 seconds).
+03:12:08 Test Case '-[KadrTests.EditingTests testGradeMatchesReference]' passed (0.007 seconds).
+03:12:11 Test Case '-[KadrTests.EditingTests testMeasurementsMatchReference]' passed (3.409 seconds).
+03:12:11 Test Case '-[KadrTests.EditingTests testNeutralRecipeLeavesColorsAlone]' passed (0.008 seconds).
+03:12:11 Test Case '-[KadrTests.EditingTests testPlannerMatchesReference]' passed (0.007 seconds).
+03:12:27 Test Case '-[KadrTests.EditingTests testRotatedPhotoComesOutUpright]' passed (15.962 seconds).
+03:12:40 Test Case '-[KadrTests.EditingTests testSceneLabelsExist]' passed (13.202 seconds).
+03:12:40 Test Case '-[KadrTests.EditingTests testShoulderIsSmoothAndEndsAtWhite]' passed (0.008 seconds).
+03:13:05 Test Case '-[KadrTests.EditingTests testStylesDiffer]' passed (24.755 seconds).
+03:13:05 Test Case '-[KadrTests.EditingTests testUnclearMaskIsNotUsed]' passed (0.006 seconds).
+03:13:11 Test Case '-[KadrTests.EditingTests testUnderexposedPhotoGetsBrighter]' passed (5.791 seconds).
+03:13:11 	 Executed 14 tests, with 0 failures (0 unexpected) in 219.155 (219.180) seconds
+03:13:11 Test Case '-[KadrTests.GeometryTests testCaptureAngles]' passed (0.003 seconds).
+03:13:11 Test Case '-[KadrTests.GeometryTests testGravity]' passed (0.003 seconds).
+03:13:11 Test Case '-[KadrTests.GeometryTests testGridRotation]' passed (0.003 seconds).
+03:13:11 Test Case '-[KadrTests.GeometryTests testLandscapeTopIsScreenRight]' passed (0.002 seconds).
+03:13:11 Test Case '-[KadrTests.GeometryTests testPreviewAndSensorConversionsAreInverse]' passed (0.003 seconds).
+03:13:11 Test Case '-[KadrTests.GeometryTests testPreviewMatchesUprightInPortrait]' passed (0.003 seconds).
+03:13:11 	 Executed 6 tests, with 0 failures (0 unexpected) in 0.018 (0.027) seconds
+03:13:24 Test Case '-[KadrTests.ScreenTests testCameraFailureIsExplained]' passed (13.077 seconds).
+03:13:34 Test Case '-[KadrTests.ScreenTests testCameraScreens]' passed (10.452 seconds).
+03:13:50 Test Case '-[KadrTests.ScreenTests testReviewAndSettings]' passed (15.273 seconds).
+03:13:50 	 Executed 3 tests, with 0 failures (0 unexpected) in 38.802 (38.824) seconds
+03:14:15 Test Case '-[KadrTests.StoreTests testOriginalSurvivesEveryRedo]' passed (25.874 seconds).
+03:14:15 Test Case '-[KadrTests.StoreTests testShotsComeBackAfterRestart]' passed (0.013 seconds).
+03:14:15 	 Executed 2 tests, with 0 failures (0 unexpected) in 25.886 (25.890) seconds
+03:14:15 	 Executed 48 tests, with 0 failures (0 unexpected) in 284.798 (284.915) seconds
+03:14:16 	 Executed 48 tests, with 0 failures (0 unexpected) in 284.798 (284.917) seconds
+03:14:19 ** TEST EXECUTE SUCCEEDED **

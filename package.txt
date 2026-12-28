@@ -1,0 +1,6 @@
+arm64
+18.0
+iphoneos26.5
+Kadr shows the live camera picture, guides your framing and takes photos. Analysis stays on this iPhone.
+Kadr saves your original and enhanced photos to your library.
+{"UIApplicationSupportsMultipleScenes":false}

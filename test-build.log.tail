@@ -1,0 +1,700 @@
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-all-target-headers.hmap (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-all-non-framework-target-headers.hmap (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr_const_extract_protocols.json (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.SwiftFileList (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.SwiftConstValuesFileList (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.LinkFileList (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr-OutputFileMap.json (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.hmap (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.hmap
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.DependencyStaticMetadataFileList (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.DependencyMetadataFileList (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-project-headers.hmap (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-own-target-headers.hmap (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-generated-files.hmap (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-all-target-headers.hmap (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-all-non-framework-target-headers.hmap (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-DebugDylibPath-normal-x86_64.txt (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-DebugDylibInstallName-normal-x86_64.txt (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/Entitlements-Simulated.plist (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    write-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/Entitlements-Simulated.plist
+
+MkDir /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /bin/mkdir -p /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest
+
+MkDir /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /bin/mkdir -p /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns
+
+MkDir /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /bin/mkdir -p /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks
+
+MkDir /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /bin/mkdir -p /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app
+
+ProcessProductPackaging "" /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.app-Simulated.xcent (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "FAKETEAMID.com.kadr.camera";
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.app-Simulated.xcent
+
+ProcessProductPackagingDER /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.app-Simulated.xcent /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.app-Simulated.xcent.der (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /usr/bin/derq query -f xml -i /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.app-Simulated.xcent -o /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.app-Simulated.xcent.der --raw
+
+Ld /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/__preview.dylib normal (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios18.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -F/Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -install_name @rpath/Kadr.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/__preview.dylib
+
+MkDir /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_output/unthinned (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /bin/mkdir -p /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_output/thinned (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /bin/mkdir -p /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/kadr/kadr/Kadr/App/Assets.xcassets (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/kadr/kadr/Kadr/App/Assets.xcassets --compile /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 18.0 --platform iphonesimulator --bundle-identifier com.kadr.camera --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks/libXCTestBundleInject.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestBundleInject.dylib (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestBundleInject.dylib /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks/XCUnit.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks/XCTestSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks/XCTestCore.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks/XCTest.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks/Testing.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks
+
+CompileAssetCatalogVariant thinned /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app /Users/runner/work/kadr/kadr/Kadr/App/Assets.xcassets (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/kadr/kadr/Kadr/App/Assets.xcassets --compile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone12,1 --filter-for-device-os-version 26.5 --development-region en --target-device iphone --minimum-deployment-target 18.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver Kadr normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Kadr -Onone @/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/kadr/kadr/build/tests/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -F /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/kadr/kadr/build/tests/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-generated-files.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-own-target-headers.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-project-headers.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr-Swift.h -working-directory /Users/runner/work/kadr/kadr -experimental-emit-module-separately -disable-cmo
+
+LinkAssetCatalog /Users/runner/work/kadr/kadr/Kadr/App/Assets.xcassets (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-linkAssetCatalog --thinned /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app --plist-output /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/AppIcon76x76@2x~ipad.png (in target 'Kadr' from project 'Kadr')
+note: Emplaced /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Assets.car (in target 'Kadr' from project 'Kadr')
+note: Emplaced /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/AppIcon60x60@2x.png (in target 'Kadr' from project 'Kadr')
+
+ProcessInfoPlistFile /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Info.plist /Users/runner/work/kadr/kadr/Kadr/App/Info.plist (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-infoPlistUtility /Users/runner/work/kadr/kadr/Kadr/App/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/assetcatalog_generated_info.plist -o /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Info.plist
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/ptrauth-5W0OE2VQ009GM9ISW1TADTAS7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/SwiftShims-EHZCWP2WL78YC1X4NIDFKVLZH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/DeveloperToolsSupport-16RQNZ1XBIMAWHW5ZFZMX48LE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_Builtin_float-1E1RO11VO775QFL9RM590DBO1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_Builtin_stddef-1DOVOYJ5KFLTZW8CPPH35P1KY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_Builtin_stdbool-6VZXQMUFVC73HADGW8HX6JJAU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_SwiftConcurrencyShims-5CM9HYHNVQSMV8AE8MKLOFRSD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_Builtin_stdarg-4M0X9NV0NV8Q18N7R98WE1KBJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_AvailabilityInternal-4XX5WMB2J94J8H5J3PGOAO4KU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/ptrcheck-DZUKCYYMPG3BJJG03QTPMI741.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_DarwinFoundation1-1359NOHAI2BM96LKBYKUFOMUE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/ExtensionFoundation-E1ISV62HE4GMDS4YII3DKSH8G.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_DarwinFoundation2-5M0EJIIWPDGB09L4353IQEJMM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_Builtin_limits-A4JZBAAGQUIP9IY8Q9VGQLI64.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_Builtin_tgmath-78H0AIXSNQ6C5J57QUBAJOHCV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_Builtin_stdint-66CVW8S8O3SY3J66DEE6SPKGV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/sys_types-65TZ7U2Z975AR2VBR42GO3LCE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_DarwinFoundation3-C76ZQU2K026K57NYWM0JYRR5B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_Builtin_stdatomic-BYQZTKRX19U0YOXYJQOA7LN51.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_Builtin_inttypes-5YV18YC9FRG6R8VNZK75FDKWT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_Builtin_intrinsics-5WJTILXFQ1IAT24VPSJ4GBBDT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Darwin-DHOLHID4EV71R9NLP1ODPI9R1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/MachO-7R7ZTLR527GJHFQSPAPI5E7XM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/ObjectiveC-BENG895AMDFEA0II6A2GPU1M8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/os_object-B2OYMK2LTZR6JNS8X0GQKEBIF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/os_workgroup-BIQ9Q7A9MDW7LE3RYINMNWCHW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/simd-BACT70KGG3XGMR9B32SLEDWJ1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Dispatch-B7UMGFKMCUI5GWL7D8DCKHNQB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/dnssd-DJ2ILFE7EGL7SI4BUTB2DJW58.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/XPC-4U5IZ0L4PAAZGAOVN2TIF6FKK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CoreFoundation-6N8NHPL3VHT4RJ3GQRP24GX3A.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/os-18T2UMFCLDG7N83FFSILQEMW6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CoreAudioTypes-J0BVMERJ5G7DCDX1T3YPF2EN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CoreGraphics-6GRHKI3WS3I9G6L2O3LNVYI5V.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Security-OIFA0CDHWC9VJO3DPN9ALMPT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CFNetwork-DQ68DJI8RQ5990XNEUS7R8FN2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CoreAudio-EGDZ2BYAL37GBUZEUAEBA3ZLG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Foundation-BQHYGXGE360CDFB9KVN8A08B7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/ImageIO-LQRUC2Z2CZPREDOQR2FLNJSW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CoreText-4I9HMAV434HJVYXL9E3PHYWOC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Spatial-5POF6KTRM0NUM31R2IF93JYRK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/UniformTypeIdentifiers-DW4DF247PTIKCQ7C9A2FQUF8Y.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Symbols-DDB2W984HNO8XEQJJEL3D3N5E.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Accessibility-B3Q93UZ7GZGYYAHKTKZ3F00SI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/UIUtilities-AZLMEITE6BBYQ79T6HUWZPHUB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CoreMIDI-ACT0T6GE2OIDR40JLHGV2DAB5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/DataDetection-5Q26VH169VZ5S7FP9I9A6D61D.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CoreData-9OBV2UA6ZU2BNLWXC5INAR699.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/OSLog-CCYP551GE2RKHNS7JER91I2GV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/_LocationEssentials-7U1JAEMQXN9BJLOJJ44IR4P86.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/FileProvider-M894AJ7Q0VOROZLBED4UKGDV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/UserNotifications-ERN8MF1LZPUDRERVHGCQGO3N5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/AudioToolbox-2JA9VOF3TBUXVYSCGF8GP8D46.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/OpenGLES-3ZZE2408QS0EKCGJBVXGG071Q.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CoreTransferable-BYUKBDYPNBSXM7MQP1CAISK3B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Network-ELGL6FUAV2KSE4RXW0XWYTHZT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CoreLocation-BQVRD3UFVW3A4NG1BJSQ5LIBG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/IOSurface-6NZUMC7WAWG5E1JPCO6810UQF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/AVRouting-612L9U5DSGTCF0ZREV78UNXP2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CoreMotion-84NKOCEVAVI96ICGAKI6XSKZP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/MediaAccessibility-DBREZQV54QGPCMUEXT31DNFKN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Metal-BPMK1N24K3SCOF865UI7D2JLI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CoreVideo-JP02Y19T6JDY0BD93LMFUNP6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Accelerate-7WP9LD4D8NEJQYYH5M1F91PL0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CoreImage-5M53NSF1YRFPJB920SBJ9FXI4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CoreML-BBYOML3IR5SCVOZVZCH7MDNN4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/QuartzCore-E8LIV5AQOQXHQMPD5BJS5RSFA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/CoreMedia-9UFG4B2TJE3Z3Q9V8UQXOCOYJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/SwiftUICore-2Z8L33B76LAYJQ2MHALVHIRFN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/UIKit-EUMDC2Z3HMJX4OKRSH45OWVX5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Vision-3B6S8C392N9RXRI9Z3RTA3493.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/MediaToolbox-B98RTTLUKZFWI6BNUCGXJY8PT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/AVFAudio-5FXOARUQBQFNKS3WUW9SGRRFM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/AVFoundation-MJ9EB2DCYI4HPJ6TTUJD55YP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Photos-6CVC0GNBZBAJS7PBDDXN85J7P.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/AVKit-Y6ZARG837TVI37C1ORTON69M.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/SwiftUI-1XBDP8D7IQAF8WD2BIUZ6246.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ Kadr (in target 'Kadr' from project 'Kadr')
+
+EmitSwiftModule normal x86_64 (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 Compiling\ CameraAdvisors.swift,\ CameraController.swift,\ CameraModel.swift,\ CameraPreview.swift,\ CameraScreen.swift,\ ColorMath.swift,\ CompositionCoach.swift /Users/runner/work/kadr/kadr/Kadr/Analysis/CameraAdvisors.swift /Users/runner/work/kadr/kadr/Kadr/Camera/CameraController.swift /Users/runner/work/kadr/kadr/Kadr/App/CameraModel.swift /Users/runner/work/kadr/kadr/Kadr/UI/CameraPreview.swift /Users/runner/work/kadr/kadr/Kadr/UI/CameraScreen.swift /Users/runner/work/kadr/kadr/Kadr/Editing/ColorMath.swift /Users/runner/work/kadr/kadr/Kadr/Analysis/CompositionCoach.swift (in target 'Kadr' from project 'Kadr')
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Analysis/CameraAdvisors.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Camera/CameraController.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/App/CameraModel.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/UI/CameraPreview.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/UI/CameraScreen.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Editing/ColorMath.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Analysis/CompositionCoach.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 Compiling\ EditEngine.swift,\ EditPlanner.swift,\ EditRenderer.swift,\ FrameAnalyzer.swift,\ FrameGeometry.swift,\ GuidanceOverlay.swift /Users/runner/work/kadr/kadr/Kadr/Editing/EditEngine.swift /Users/runner/work/kadr/kadr/Kadr/Editing/EditPlanner.swift /Users/runner/work/kadr/kadr/Kadr/Editing/EditRenderer.swift /Users/runner/work/kadr/kadr/Kadr/Analysis/FrameAnalyzer.swift /Users/runner/work/kadr/kadr/Kadr/Analysis/FrameGeometry.swift /Users/runner/work/kadr/kadr/Kadr/UI/GuidanceOverlay.swift (in target 'Kadr' from project 'Kadr')
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Editing/EditEngine.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Editing/EditPlanner.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Editing/EditRenderer.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Analysis/FrameAnalyzer.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Analysis/FrameGeometry.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/UI/GuidanceOverlay.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 Compiling\ ReviewScreen.swift,\ SceneReading.swift,\ SettingsScreen.swift,\ ShotStore.swift,\ Theme.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/kadr/kadr/Kadr/UI/ReviewScreen.swift /Users/runner/work/kadr/kadr/Kadr/Analysis/SceneReading.swift /Users/runner/work/kadr/kadr/Kadr/UI/SettingsScreen.swift /Users/runner/work/kadr/kadr/Kadr/Library/ShotStore.swift /Users/runner/work/kadr/kadr/Kadr/UI/Theme.swift /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Kadr' from project 'Kadr')
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/UI/ReviewScreen.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Analysis/SceneReading.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/UI/SettingsScreen.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Library/ShotStore.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/UI/Theme.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 Compiling\ KadrApp.swift,\ LivePipeline.swift,\ LumaGrid.swift,\ MotionReader.swift,\ PhotoStats.swift,\ PhotosSaver.swift /Users/runner/work/kadr/kadr/Kadr/App/KadrApp.swift /Users/runner/work/kadr/kadr/Kadr/Analysis/LivePipeline.swift /Users/runner/work/kadr/kadr/Kadr/Analysis/LumaGrid.swift /Users/runner/work/kadr/kadr/Kadr/Camera/MotionReader.swift /Users/runner/work/kadr/kadr/Kadr/Editing/PhotoStats.swift /Users/runner/work/kadr/kadr/Kadr/Library/PhotosSaver.swift (in target 'Kadr' from project 'Kadr')
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/App/KadrApp.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Analysis/LivePipeline.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Analysis/LumaGrid.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Camera/MotionReader.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Editing/PhotoStats.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/Kadr/Library/PhotosSaver.swift (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for Kadr (in target 'Kadr' from project 'Kadr')
+
+SwiftDriver\ Compilation\ Requirements Kadr normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Kadr -Onone @/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/kadr/kadr/build/tests/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -F /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/kadr/kadr/build/tests/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-generated-files.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-own-target-headers.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-project-headers.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr-Swift.h -working-directory /Users/runner/work/kadr/kadr -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ReviewScreen.swift, SceneReading.swift, SettingsScreen.swift, ShotStore.swift, Theme.swift, GeneratedAssetSymbols.swift (in target 'Kadr' from project 'Kadr')
+
+SwiftMergeGeneratedHeaders /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/Kadr-Swift.h /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr-Swift.h (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-swiftHeaderTool -arch x86_64 /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr-Swift.h -o /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/Kadr-Swift.h
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.swiftmodule (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.swiftmodule /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.swiftdoc (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.swiftdoc /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.abi.json (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.abi.json /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.swiftsourceinfo (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.swiftsourceinfo /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriver KadrTests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KadrTests -Onone @/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/kadr/kadr/build/tests/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/kadr/kadr/build/tests/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-generated-files.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-own-target-headers.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-project-headers.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests-Swift.h -working-directory /Users/runner/work/kadr/kadr -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling KadrApp.swift, LivePipeline.swift, LumaGrid.swift, MotionReader.swift, PhotoStats.swift, PhotosSaver.swift (in target 'Kadr' from project 'Kadr')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling CameraAdvisors.swift, CameraController.swift, CameraModel.swift, CameraPreview.swift, CameraScreen.swift, ColorMath.swift, CompositionCoach.swift (in target 'Kadr' from project 'Kadr')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling EditEngine.swift, EditPlanner.swift, EditRenderer.swift, FrameAnalyzer.swift, FrameGeometry.swift, GuidanceOverlay.swift (in target 'Kadr' from project 'Kadr')
+
+SwiftDriver\ Compilation Kadr normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Kadr -Onone @/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/kadr/kadr/build/tests/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -F /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/kadr/kadr/build/tests/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-generated-files.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-own-target-headers.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-project-headers.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr-Swift.h -working-directory /Users/runner/work/kadr/kadr -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Kadr.debug.dylib normal (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios18.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -F/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.LinkFileList -install_name @rpath/Kadr.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.swiftmodule @/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Kadr.debug.dylib
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-8D8PRZKNDRA918YEIRDMCQNZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-DQY6PPDLSIQRVVQXXKYGBQA3B.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface x86_64 /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-1MBLORH1M1E74.swiftmodule
+
+ConstructStubExecutorLinkFileList /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-ExecutorLinkFileList-normal-x86_64.txt (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    construct-stub-executor-link-file-list /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Kadr.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'Kadr' from project 'Kadr')
+
+Ld /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Kadr normal (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios18.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -F/Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr-ExecutorLinkFileList-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.app-Simulated.xcent.der /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Kadr.debug.dylib -Xlinker -no_adhoc_codesign -o /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Kadr
+
+SwiftExplicitDependencyCompileModuleFromInterface x86_64 /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-3A081WUKYPZ3L.swiftmodule
+
+CopySwiftLibs /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Kadr.debug.dylib --scan-folder /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks --scan-folder /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns --scan-folder /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/SystemExtensions --scan-folder /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Extensions --platform iphonesimulator --toolchain /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --module-name Kadr --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 18.0 --bundle-identifier com.kadr.camera --output /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app --target-triple x86_64-apple-ios18.0-simulator --binary-file /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Kadr --dependency-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr_dependency_info.dat --stringsdata-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.SwiftFileList --metadata-file-list /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Objects-normal/x86_64/Kadr.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-28 03:00:04.002 appintentsmetadataprocessor[7566:26290] Starting appintentsmetadataprocessor export
+2026-12-28 03:00:04.006 appintentsmetadataprocessor[7566:26290] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Info.plist --temp-dir-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/ssu --bundle-id com.kadr.camera --product-path /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app --extracted-metadata-path /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Metadata.appintents --metadata-file-list /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/Kadr.build/Kadr.DependencyMetadataFileList --source-file /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Info.plist --archive-ssu-assets
+2026-12-28 03:00:04.050 appintentsnltrainingprocessor[7567:26291] Parsing options for appintentsnltrainingprocessor
+2026-12-28 03:00:04.051 appintentsnltrainingprocessor[7567:26291] Starting AppIntents SSU YAML Generation
+2026-12-28 03:00:04.052 appintentsnltrainingprocessor[7567:26291] No AppShortcuts found - Skipping.
+
+CpResource /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/golden.json /Users/runner/work/kadr/kadr/KadrTests/Samples/golden.json (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/kadr/kadr/KadrTests/Samples/golden.json /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest
+
+ProcessInfoPlistFile /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/Info.plist /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/empty-KadrTests.plist (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-infoPlistUtility /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/empty-KadrTests.plist -producttype com.apple.product-type.bundle.unit-test -expandbuildsettings -format binary -platform iphonesimulator -o /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/Info.plist
+
+CpResource /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/flower.jpg /Users/runner/work/kadr/kadr/KadrTests/Samples/flower.jpg (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/kadr/kadr/KadrTests/Samples/flower.jpg /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest
+
+CpResource /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/coffee.jpg /Users/runner/work/kadr/kadr/KadrTests/Samples/coffee.jpg (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/kadr/kadr/KadrTests/Samples/coffee.jpg /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest
+
+CpResource /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/china_under.jpg /Users/runner/work/kadr/kadr/KadrTests/Samples/china_under.jpg (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/kadr/kadr/KadrTests/Samples/china_under.jpg /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest
+
+CpResource /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/china.jpg /Users/runner/work/kadr/kadr/KadrTests/Samples/china.jpg (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/kadr/kadr/KadrTests/Samples/china.jpg /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest
+
+CpResource /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/cat.jpg /Users/runner/work/kadr/kadr/KadrTests/Samples/cat.jpg (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/kadr/kadr/KadrTests/Samples/cat.jpg /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest
+
+CpResource /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/astronaut.jpg /Users/runner/work/kadr/kadr/KadrTests/Samples/astronaut.jpg (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/kadr/kadr/KadrTests/Samples/astronaut.jpg /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest
+
+CpResource /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/CREDITS.md /Users/runner/work/kadr/kadr/KadrTests/Samples/CREDITS.md (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/kadr/kadr/KadrTests/Samples/CREDITS.md /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ KadrTests (in target 'KadrTests' from project 'Kadr')
+
+EmitSwiftModule normal x86_64 (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 Compiling\ EditingTests.swift /Users/runner/work/kadr/kadr/KadrTests/EditingTests.swift (in target 'KadrTests' from project 'Kadr')
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/KadrTests/EditingTests.swift (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 Compiling\ CoachTests.swift /Users/runner/work/kadr/kadr/KadrTests/CoachTests.swift (in target 'KadrTests' from project 'Kadr')
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/KadrTests/CoachTests.swift (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftCompile normal x86_64 Compiling\ StoreAndScreenTests.swift /Users/runner/work/kadr/kadr/KadrTests/StoreAndScreenTests.swift (in target 'KadrTests' from project 'Kadr')
+
+SwiftCompile normal x86_64 /Users/runner/work/kadr/kadr/KadrTests/StoreAndScreenTests.swift (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for KadrTests (in target 'KadrTests' from project 'Kadr')
+
+SwiftDriver\ Compilation\ Requirements KadrTests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KadrTests -Onone @/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/kadr/kadr/build/tests/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/kadr/kadr/build/tests/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-generated-files.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-own-target-headers.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-project-headers.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests-Swift.h -working-directory /Users/runner/work/kadr/kadr -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/DerivedSources/KadrTests-Swift.h /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests-Swift.h (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-swiftHeaderTool -arch x86_64 /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests-Swift.h -o /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/DerivedSources/KadrTests-Swift.h
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/KadrTests.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.swiftmodule (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.swiftmodule /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/KadrTests.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/KadrTests.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.swiftdoc (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.swiftdoc /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/KadrTests.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/KadrTests.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.abi.json (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.abi.json /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/KadrTests.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/KadrTests.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.swiftsourceinfo (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.swiftsourceinfo /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/KadrTests.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling StoreAndScreenTests.swift (in target 'KadrTests' from project 'Kadr')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling CoachTests.swift (in target 'KadrTests' from project 'Kadr')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling EditingTests.swift (in target 'KadrTests' from project 'Kadr')
+
+SwiftDriver\ Compilation KadrTests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KadrTests -Onone @/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/kadr/kadr/build/tests/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/kadr/kadr/build/tests/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/kadr/kadr/build/tests/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-generated-files.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-own-target-headers.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests-project-headers.hmap -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests-Swift.h -working-directory /Users/runner/work/kadr/kadr -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/KadrTests normal (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios18.0-simulator -bundle -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -bundle_loader /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Kadr -Xlinker -object_path_lto -Xlinker /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.swiftmodule @/Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests-linker-args.resp -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Kadr.debug.dylib -Xlinker -no_adhoc_codesign -o /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/KadrTests
+
+CopySwiftLibs /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/KadrTests --scan-folder /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/Frameworks --scan-folder /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/PlugIns --scan-folder /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/SystemExtensions --scan-folder /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/Extensions --platform iphonesimulator --toolchain /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/5f4a441a6d0a11f2e9b28c67384263afe92320f7/Metal.xctoolchain --module-name KadrTests --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 18.0 --bundle-identifier com.kadr.camera.tests --output /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest --target-triple x86_64-apple-ios18.0-simulator --binary-file /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/KadrTests --dependency-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests_dependency_info.dat --stringsdata-file /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.SwiftFileList --metadata-file-list /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/Objects-normal/x86_64/KadrTests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-28 03:00:07.871 appintentsmetadataprocessor[7706:26608] Starting appintentsmetadataprocessor export
+2026-12-28 03:00:07.875 appintentsmetadataprocessor[7706:26608] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/Info.plist --temp-dir-path /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/ssu --bundle-id com.kadr.camera.tests --product-path /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest --extracted-metadata-path /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/Metadata.appintents --metadata-file-list /Users/runner/work/kadr/kadr/build/tests/Build/Intermediates.noindex/Kadr.build/Debug-iphonesimulator/KadrTests.build/KadrTests.DependencyMetadataFileList --source-file /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest/Info.plist --archive-ssu-assets
+2026-12-28 03:00:07.919 appintentsnltrainingprocessor[7713:26622] Parsing options for appintentsnltrainingprocessor
+2026-12-28 03:00:07.920 appintentsnltrainingprocessor[7713:26622] Starting AppIntents SSU YAML Generation
+2026-12-28 03:00:07.920 appintentsnltrainingprocessor[7713:26622] No AppShortcuts found - Skipping.
+
+CodeSign /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest
+
+RegisterExecutionPolicyException /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-RegisterExecutionPolicyException /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest
+
+Touch /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest (in target 'KadrTests' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /usr/bin/touch -c /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/PlugIns/KadrTests.xctest
+
+CodeSign /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Kadr.debug.dylib (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/Kadr.debug.dylib
+
+CodeSign /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/__preview.dylib (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app/__preview.dylib
+
+CodeSign /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app
+
+RegisterExecutionPolicyException /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-RegisterExecutionPolicyException /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app
+
+Validate /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    builtin-validationUtility /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app (in target 'Kadr' from project 'Kadr')
+    cd /Users/runner/work/kadr/kadr
+    /usr/bin/touch -c /Users/runner/work/kadr/kadr/build/tests/Build/Products/Debug-iphonesimulator/Kadr.app
+
+** TEST BUILD SUCCEEDED **
+

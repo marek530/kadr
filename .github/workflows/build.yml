@@ -2,20 +2,40 @@ name: Build
 
 on:
   push:
-    branches-ignore: [build-output]
+    branches-ignore: [build-output, check-output]
   workflow_dispatch:
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: write
 
 jobs:
   build:
-    runs-on: xcode-27
-    timeout-minutes: 45
+    # Xcode 27 makes the app that gets installed. GitHub has few of those Macs and sometimes gives up
+    # waiting for one, so an older image runs the same steps to catch mistakes early.
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - image: xcode-27
+            branch: build-output
+          - image: macos-15
+            branch: check-output
+    name: ${{ matrix.image }}
+    runs-on: ${{ matrix.image }}
+    timeout-minutes: 60
     env:
       OUT: ${{ github.workspace }}/output
     steps:
       - uses: actions/checkout@v4
+
+      - name: Pick the newest Xcode
+        run: |
+          newest=$(ls -d /Applications/Xcode_*.app | grep -viE 'beta|rc' | sort -V | tail -1)
+          if [ -n "$newest" ]; then sudo xcode-select -s "$newest"; fi
 
       - name: Show tools
         run: |
@@ -79,8 +99,8 @@ jobs:
           grep -E "Test Case .*(passed|failed)|Executed|TEST " "$OUT/test.log" > "$OUT/tests.txt" 2>/dev/null || true
           for log in "$OUT"/*.log; do tail -n 400 "$log" > "$log.tail"; rm "$log"; done
           cd "$OUT"
-          git init -q -b build-output
+          git init -q -b ${{ matrix.branch }}
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -qm "Results for ${GITHUB_SHA::7}"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" build-output
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ${{ matrix.branch }}

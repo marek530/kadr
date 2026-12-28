@@ -2,7 +2,7 @@ name: Build
 
 on:
   push:
-    branches-ignore: [build-output, check-output]
+    branches-ignore: [build-output, check-output, main]
   workflow_dispatch:
 
 concurrency:
@@ -20,9 +20,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - image: xcode-27
-            branch: build-output
-          - image: macos-15
+          - image: macos-26-intel
             branch: check-output
     name: ${{ matrix.image }}
     runs-on: ${{ matrix.image }}

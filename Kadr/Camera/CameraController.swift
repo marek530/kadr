@@ -268,8 +268,12 @@ final class CameraController: NSObject {
         }
         if !locked, device.isExposurePointOfInterestSupported,
            device.isExposureModeSupported(.continuousAutoExposure) {
-            device.exposurePointOfInterest = CGPoint(x: 0.5, y: 0.5)
-            device.exposureMode = .continuousAutoExposure
+            // Setting this again without need would make the picture pulse.
+            let center = CGPoint(x: 0.5, y: 0.5)
+            if device.exposurePointOfInterest != center {
+                device.exposurePointOfInterest = center
+                device.exposureMode = .continuousAutoExposure
+            }
         }
     }
 

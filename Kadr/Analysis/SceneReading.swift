@@ -86,7 +86,8 @@ struct SceneReading: Sendable {
     var zoom = 1.0
 
     var isDark: Bool { (ev100 ?? 10) < 4 }
-    var isVeryDark: Bool { (ev100 ?? 10) < 1 }
+    /// The camera has run out of light when a dark scene still looks dark after full amplification.
+    var isVeryDark: Bool { (ev100 ?? 10) < 1 || (isDark && grid.meanLuma < 0.12) }
     var subjectIsMoving: Bool { subjectSpeed > 0.45 && cameraMotion < 0.9 }
 }
 

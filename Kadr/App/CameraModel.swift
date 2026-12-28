@@ -67,6 +67,7 @@ final class CameraModel: ObservableObject {
     private var subjectIsMoving = false
     private var holdsManualFocus = false
     private var zoomAtPinchStart: Double?
+    private var ignoresMeasuredZoomUntil = Date.distantPast
     private var wantsToRun = false
     private var forwarding: AnyCancellable?
     private var noticeTask: Task<Void, Never>?
@@ -181,7 +182,8 @@ final class CameraModel: ObservableObject {
         // A result measured before the phone was turned describes the wrong frame.
         guard result.orientation == orientation, access == .ready else { return }
         subjectIsMoving = result.subjectIsMoving
-        zoom = result.zoom
+        // Frames still in flight carry the old zoom right after the user changes it.
+        if zoomAtPinchStart == nil, Date.now > ignoresMeasuredZoomUntil { zoom = result.zoom }
 
         if settings.coachOn {
             let wasReady = guidance.kind == .good
@@ -235,6 +237,7 @@ final class CameraModel: ObservableObject {
 
     func select(_ lens: Lens) {
         zoom = lens.rawValue
+        ignoresMeasuredZoomUntil = .now + 0.7
         autoFocusPoint = nil
         camera.setZoom(lens.rawValue, animated: true)
         withAnimation(.snappy) { lensAdvice = nil }
@@ -247,7 +250,10 @@ final class CameraModel: ObservableObject {
         camera.setZoom(zoom, animated: false)
     }
 
-    func endPinch() { zoomAtPinchStart = nil }
+    func endPinch() {
+        zoomAtPinchStart = nil
+        ignoresMeasuredZoomUntil = .now + 0.4
+    }
 
     func focus(atPreview point: CGPoint) {
         holdsManualFocus = true

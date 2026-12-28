@@ -118,6 +118,10 @@ final class CoachTests: XCTestCase {
         var reading = SceneReading()
         reading.ev100 = -1
         XCTAssertEqual(coach.advise(reading).kind, .tooDark)
+        // Out of amplification: the light reads a little higher, but the picture is still black.
+        reading.ev100 = 2
+        reading.grid = LumaGrid(columns: 24, rows: 32, uniform: 0.06)
+        XCTAssertEqual(coach.advise(reading).kind, .tooDark)
     }
 
     func testBystanderAndEdgeObjectAreReported() {

@@ -23,16 +23,18 @@ enum SceneKind: String, Codable, CaseIterable, Sendable {
     /// Scenes where the view itself is the subject, so nobody should be told to step closer.
     var isWideView: Bool { self == .landscape || self == .building || self == .sunset || self == .snow }
 
-    private static let words: [(SceneKind, Set<String>)] = [
-        (.sunset, ["sunset", "sunrise"]),
-        (.snow, ["snow", "ski", "skiing", "glacier", "snowboarding"]),
-        (.food, ["food", "meal", "dessert", "drink", "coffee", "fruit", "plate", "cake", "pizza",
-                 "salad", "bread", "vegetable", "sushi", "tableware", "tea"]),
-        (.document, ["document", "receipt", "handwriting", "printed", "book", "whiteboard"]),
-        (.building, ["building", "skyline", "cityscape", "architecture", "tower", "bridge", "castle",
-                     "church", "monument", "skyscraper", "temple", "pagoda"]),
-        (.landscape, ["landscape", "mountain", "beach", "ocean", "sea", "lake", "forest", "field",
-                      "desert", "cliff", "waterfall", "shore", "hill", "valley", "river", "canyon", "coast"])
+    /// Labels from Apple's on-device classifier that identify each scene. Order decides nothing,
+    /// the most confident match wins.
+    static let labels: [(SceneKind, Set<String>)] = [
+        (.sunset, ["sunset_sunrise"]),
+        (.snow, ["snow", "skiing", "snowboarding", "glacier"]),
+        (.food, ["food", "dessert", "fruit", "salad", "bread", "sushi", "pizza", "coffee", "tea_drink",
+                 "cake", "vegetable", "seafood", "plate", "drink"]),
+        (.document, ["document", "receipt", "handwriting", "printed_page", "whiteboard", "newspaper"]),
+        (.building, ["building", "cityscape", "skyscraper", "castle", "monument", "tower", "belltower",
+                     "clock_tower", "bridge", "lighthouse"]),
+        (.landscape, ["mountain", "beach", "ocean", "lake", "forest", "hill", "cliff", "canyon", "desert",
+                      "waterfall", "river", "shore", "island", "wetland"])
     ]
 
     /// Combines what was detected with the classifier's labels and the measured light.
@@ -41,8 +43,7 @@ enum SceneKind: String, Codable, CaseIterable, Sendable {
     ) -> SceneKind {
         var scores: [SceneKind: Float] = [:]
         for (label, confidence) in labels where confidence > 0.25 {
-            let parts = Set(label.lowercased().split(whereSeparator: { !$0.isLetter }).map(String.init))
-            for (kind, vocabulary) in words where !parts.isDisjoint(with: vocabulary) {
+            for (kind, known) in Self.labels where known.contains(label) {
                 scores[kind] = max(scores[kind] ?? 0, confidence)
             }
         }

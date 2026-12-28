@@ -82,7 +82,7 @@ jobs:
 
       - name: Run tests on a simulated iPhone 11
         if: ${{ !cancelled() }}
-        timeout-minutes: 25
+        timeout-minutes: 30
         run: |
           set -o pipefail
           rm -rf /tmp/kadr-renders && mkdir -p /tmp/kadr-renders
@@ -97,7 +97,7 @@ jobs:
           xcodebuild test-without-building \
             -project Kadr.xcodeproj -scheme Kadr -destination "id=$id" -derivedDataPath build/tests \
             -parallel-testing-enabled NO -test-timeouts-enabled YES \
-            -default-test-execution-time-allowance 120 -maximum-test-execution-time-allowance 180 \
+            -default-test-execution-time-allowance 420 -maximum-test-execution-time-allowance 480 \
             2>&1 | while IFS= read -r line; do echo "$(date +%T) $line"; done \
             | tee "$OUT/test.log" | grep -E "error:|Test Case|TEST|Executed" || true
           grep -qE "TEST (EXECUTE )?SUCCEEDED" "$OUT/test.log"

@@ -1,5 +1,6 @@
 import CoreGraphics
 import ImageIO
+import UIKit
 import UniformTypeIdentifiers
 import Vision
 import XCTest
@@ -31,6 +32,12 @@ enum Samples {
     static func stats(_ data: Data) throws -> PhotoStats {
         let image = try pixels(data)
         return PhotoStats(pixels: image.pixels, width: image.width, height: image.height)
+    }
+
+    static func keepAsJPEG(_ data: Data, as name: String) throws {
+        let source = try XCTUnwrap(CGImageSourceCreateWithData(data as CFData, nil))
+        let image = try XCTUnwrap(CGImageSourceCreateImageAtIndex(source, 0, nil))
+        keep(try XCTUnwrap(UIImage(cgImage: image).jpegData(compressionQuality: 0.95)), as: name)
     }
 
     /// The simulator can write to the Mac's own disk, which is how the cloud build collects pictures.
@@ -127,12 +134,13 @@ final class EditingTests: XCTestCase {
         }
     }
 
-    /// The simulator can't run every Vision model, so this only records what is available there.
-    func testRecordVisionSupport() throws {
+    /// Also records what the simulator's Vision models return. On some Macs they don't really work.
+    func testSceneLabelsExist() throws {
         let request = VNClassifyImageRequest()
         let names = try request.supportedIdentifiers()
         Samples.keep(Data(names.sorted().joined(separator: "\n").utf8), as: "labels.txt")
-        XCTAssertGreaterThan(names.count, 100)
+        let unknown = SceneKind.labels.flatMap(\.1).filter { !names.contains($0) }
+        XCTAssertEqual(unknown, [], "Scene labels must exist in Apple's classifier")
         for name in ["astronaut", "coffee", "china"] {
             let handler = VNImageRequestHandler(data: try Samples.data(name), options: [:])
             do {
@@ -159,7 +167,7 @@ final class EditingTests: XCTestCase {
             let original = try Samples.data(name)
             let result = try await engine.enhance(original, style: .natural, sceneHint: nil, allowsBackgroundBlur: true)
             Samples.keep(original, as: "\(name)-1-original.jpg")
-            Samples.keep(result.data, as: "\(name)-2-natural.\(result.fileExtension)")
+            try Samples.keepAsJPEG(result.data, as: "\(name)-2-natural.jpg")
             print("KADR \(name) scene=\(result.scene.rawValue) changes=\(result.recipe.changes) recipe=\(result.recipe)")
 
             let before = try Samples.pixels(original)
@@ -189,7 +197,7 @@ final class EditingTests: XCTestCase {
         var medians: [EditStyle: PhotoStats] = [:]
         for style in EditStyle.allCases {
             let result = try await engine.enhance(original, style: style, sceneHint: nil, allowsBackgroundBlur: true)
-            Samples.keep(result.data, as: "style-\(style.rawValue).\(result.fileExtension)")
+            try Samples.keepAsJPEG(result.data, as: "style-\(style.rawValue).jpg")
             medians[style] = try Samples.stats(result.data)
         }
         let natural = try XCTUnwrap(medians[.natural])
